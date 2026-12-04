@@ -1,0 +1,77 @@
+{
+  "normalized": true,
+  "system": "msgraph",
+  "accounts": [
+    {
+      "username": "elena.ortiz@example.com",
+      "email": "elena.ortiz@example.com",
+      "display_name": "Elena Ortiz",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "Global Administrator"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "jordan.lee@example.com",
+      "email": "jordan.lee@example.com",
+      "display_name": "Jordan Lee",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "Global Administrator"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "marcus.webb@example.com",
+      "email": "marcus.webb@example.com",
+      "display_name": "Marcus Webb",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "mia.park@example.com",
+      "email": "mia.park@example.com",
+      "display_name": "Mia Park",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "User Administrator"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "nora.kim@example.com",
+      "email": "nora.kim@example.com",
+      "display_name": "Nora Kim",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "omar.haddad@example.com",
+      "email": "omar.haddad@example.com",
+      "display_name": "Omar Haddad",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "Security Reader"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "shared.old@example.com",
+      "email": "shared.old@example.com",
+      "display_name": "Shared Mailbox Old",
+      "enabled": false,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    }
+  ]
+}

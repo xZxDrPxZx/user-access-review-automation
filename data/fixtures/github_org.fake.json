@@ -1,0 +1,21 @@
+{
+  "_note": "FAKE SAMPLE DATA in the shape of the GitHub REST responses for an organization. All logins are fictional.",
+  "org": "example-co-fake",
+  "members": [
+    {"login": "jordan-lee", "id": 1001},
+    {"login": "pshah-dev", "id": 1002},
+    {"login": "sam-nguyen", "id": 1003},
+    {"login": "ravi-iyer", "id": 1004},
+    {"login": "tyler-brooks", "id": 1005},
+    {"login": "mia-park", "id": 1006},
+    {"login": "unknown-contrib-42", "id": 1007}
+  ],
+  "admins": [
+    {"login": "jordan-lee", "id": 1001},
+    {"login": "ravi-iyer", "id": 1004},
+    {"login": "mia-park", "id": 1006}
+  ],
+  "outside_collaborators": [
+    {"login": "chloe-baker", "id": 1008}
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "normalized": true,
+  "system": "okta",
+  "accounts": [
+    {
+      "username": "dana.cole@example.com",
+      "email": "dana.cole@example.com",
+      "display_name": "Dana Cole",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "USER_ADMIN"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "guest.vendor@vendor-fake.example",
+      "email": "guest.vendor@vendor-fake.example",
+      "display_name": "Guest Vendor",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "jordan.lee@example.com",
+      "email": "jordan.lee@example.com",
+      "display_name": "Jordan Lee",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "SUPER_ADMIN"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "marcus.webb@example.com",
+      "email": "marcus.webb@example.com",
+      "display_name": "Marcus Webb",
+      "enabled": false,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "mia.park@example.com",
+      "email": "mia.park@example.com",
+      "display_name": "Mia Park",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "SUPER_ADMIN"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "omar.haddad@example.com",
+      "email": "omar.haddad@example.com",
+      "display_name": "Omar Haddad",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "READ_ONLY_ADMIN"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "priya.shah@example.com",
+      "email": "priya.shah@example.com",
+      "display_name": "Priya Shah",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "sam.rivera@example.com",
+      "email": "sam.rivera@example.com",
+      "display_name": "Sam Rivera",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    },
+    {
+      "username": "tyler.brooks@example.com",
+      "email": "tyler.brooks@example.com",
+      "display_name": "Tyler Brooks",
+      "enabled": false,
+      "is_admin": false,
+      "privileges": [],
+      "account_type": "user"
+    }
+  ]
+}

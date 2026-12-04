@@ -1,0 +1,99 @@
+{
+  "normalized": true,
+  "system": "aws",
+  "accounts": [
+    {
+      "username": "elena.ortiz",
+      "email": "elena.ortiz@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "AdministratorAccess"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "jordan.lee",
+      "email": "jordan.lee@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "group:Admins",
+        "AdministratorAccess"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "marcus.webb",
+      "email": "marcus.webb@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "PowerUserAccess",
+        "group:Developers",
+        "ReadOnlyAccess"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "mia.park",
+      "email": "mia.park@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "group:Admins",
+        "AdministratorAccess"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "omar.haddad",
+      "email": "omar.haddad@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "SecurityAudit"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "priya.shah",
+      "email": "priya.shah@example.com",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "group:Developers",
+        "ReadOnlyAccess"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "svc-backup",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "inline:backup-bucket-write"
+      ],
+      "account_type": "iam-user"
+    },
+    {
+      "username": "temp.audit",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "inline:temp-full-access"
+      ],
+      "account_type": "iam-user"
+    }
+  ]
+}

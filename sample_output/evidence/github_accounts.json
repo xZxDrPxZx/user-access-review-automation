@@ -1,0 +1,94 @@
+{
+  "normalized": true,
+  "system": "github",
+  "accounts": [
+    {
+      "username": "chloe-baker",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "outside-collaborator"
+      ],
+      "account_type": "outside-collaborator"
+    },
+    {
+      "username": "jordan-lee",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "org-owner"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "mia-park",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "org-owner"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "pshah-dev",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "org-member"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "ravi-iyer",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": true,
+      "privileges": [
+        "org-owner"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "sam-nguyen",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "org-member"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "tyler-brooks",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "org-member"
+      ],
+      "account_type": "user"
+    },
+    {
+      "username": "unknown-contrib-42",
+      "email": "",
+      "display_name": "",
+      "enabled": true,
+      "is_admin": false,
+      "privileges": [
+        "org-member"
+      ],
+      "account_type": "user"
+    }
+  ]
+}

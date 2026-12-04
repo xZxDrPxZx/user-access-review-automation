@@ -1,0 +1,17 @@
+{
+  "_note": "FAKE SAMPLE DATA in the shape of Microsoft Graph GET /users and /directoryRoles/{id}/members. All users are fictional.",
+  "users": [
+    {"id": "fake-guid-01", "displayName": "Jordan Lee", "userPrincipalName": "jordan.lee@example.com", "mail": "jordan.lee@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-02", "displayName": "Elena Ortiz", "userPrincipalName": "elena.ortiz@example.com", "mail": "elena.ortiz@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-03", "displayName": "Nora Kim", "userPrincipalName": "nora.kim@example.com", "mail": "nora.kim@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-04", "displayName": "Marcus Webb", "userPrincipalName": "marcus.webb@example.com", "mail": "marcus.webb@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-05", "displayName": "Mia Park", "userPrincipalName": "mia.park@example.com", "mail": "mia.park@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-06", "displayName": "Omar Haddad", "userPrincipalName": "omar.haddad@example.com", "mail": "omar.haddad@example.com", "accountEnabled": true, "userType": "Member"},
+    {"id": "fake-guid-07", "displayName": "Shared Mailbox Old", "userPrincipalName": "shared.old@example.com", "mail": "shared.old@example.com", "accountEnabled": false, "userType": "Member"}
+  ],
+  "directory_roles": [
+    {"displayName": "Global Administrator", "members": [{"id": "fake-guid-01"}, {"id": "fake-guid-02"}]},
+    {"displayName": "Security Reader", "members": [{"id": "fake-guid-06"}]},
+    {"displayName": "User Administrator", "members": [{"id": "fake-guid-05"}]}
+  ]
+}

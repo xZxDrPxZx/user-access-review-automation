@@ -1,0 +1,17 @@
+{
+  "_comment": "Fictional example policy. disable_within_days is an organization-defined parameter for AC-2(3); set it to your own policy value.",
+  "disable_within_days": 1,
+  "admin_policy_arns": ["arn:aws:iam::aws:policy/AdministratorAccess"],
+  "read_only_admin_roles": ["READ_ONLY_ADMIN", "REPORT_ADMIN", "Global Reader", "Security Reader"],
+  "role_entitlements": {
+    "it-admin":         {"admin_on": ["aws", "github", "okta", "msgraph"]},
+    "security-analyst": {"admin_on": []},
+    "engineer":         {"admin_on": []},
+    "finance":          {"admin_on": []},
+    "hr-analyst":       {"admin_on": ["okta"]},
+    "contractor":       {"admin_on": []}
+  },
+  "service_accounts": [
+    {"system": "aws", "account": "svc-backup", "owner": "jordan.lee", "justification": "Nightly backup job (fictional)"}
+  ]
+}

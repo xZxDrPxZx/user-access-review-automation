@@ -1,0 +1,20 @@
+{
+  "_note": "FAKE SAMPLE DATA in the shape of Okta GET /api/v1/users plus per-user role types. All users are fictional.",
+  "users": [
+    {"id": "00uFAKE01", "status": "ACTIVE", "profile": {"login": "jordan.lee@example.com", "email": "jordan.lee@example.com", "firstName": "Jordan", "lastName": "Lee"}},
+    {"id": "00uFAKE02", "status": "ACTIVE", "profile": {"login": "priya.shah@example.com", "email": "priya.shah@example.com", "firstName": "Priya", "lastName": "Shah"}},
+    {"id": "00uFAKE03", "status": "DEPROVISIONED", "profile": {"login": "marcus.webb@example.com", "email": "marcus.webb@example.com", "firstName": "Marcus", "lastName": "Webb"}},
+    {"id": "00uFAKE04", "status": "ACTIVE", "profile": {"login": "dana.cole@example.com", "email": "dana.cole@example.com", "firstName": "Dana", "lastName": "Cole"}},
+    {"id": "00uFAKE05", "status": "SUSPENDED", "profile": {"login": "tyler.brooks@example.com", "email": "tyler.brooks@example.com", "firstName": "Tyler", "lastName": "Brooks"}},
+    {"id": "00uFAKE06", "status": "ACTIVE", "profile": {"login": "mia.park@example.com", "email": "mia.park@example.com", "firstName": "Mia", "lastName": "Park"}},
+    {"id": "00uFAKE07", "status": "ACTIVE", "profile": {"login": "omar.haddad@example.com", "email": "omar.haddad@example.com", "firstName": "Omar", "lastName": "Haddad"}},
+    {"id": "00uFAKE08", "status": "ACTIVE", "profile": {"login": "sam.rivera@example.com", "email": "sam.rivera@example.com", "firstName": "Sam", "lastName": "Rivera"}},
+    {"id": "00uFAKE09", "status": "ACTIVE", "profile": {"login": "guest.vendor@vendor-fake.example", "email": "guest.vendor@vendor-fake.example", "firstName": "Guest", "lastName": "Vendor"}}
+  ],
+  "roles_by_user": {
+    "00uFAKE01": ["SUPER_ADMIN"],
+    "00uFAKE04": ["USER_ADMIN"],
+    "00uFAKE06": ["SUPER_ADMIN"],
+    "00uFAKE07": ["READ_ONLY_ADMIN"]
+  }
+}

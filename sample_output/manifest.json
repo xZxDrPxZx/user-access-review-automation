@@ -1,0 +1,55 @@
+{
+  "tool": "user-access-review-automation",
+  "version": "1.0.0",
+  "as_of": "2026-12-04",
+  "fake_data": true,
+  "inputs": {
+    "hr_roster": {
+      "path": "data/hr_roster.fake.csv",
+      "sha256": "b7309b4c900c9ae4c13ac42ca1ac5d369efc1931be182bbc6b89f0c452d0d819"
+    },
+    "policy": {
+      "path": "config/policy.json",
+      "sha256": "ab6c7712c48d6fb0f5f2889dfa5cb9cd04fcf4d034497499087593461314c138"
+    },
+    "systems": {
+      "aws": {
+        "mode": "offline",
+        "source": "data/fixtures/aws_iam.fake.json",
+        "source_sha256": "cac8ce8493c4edd91b902df0fe4afc219ea42dc5d554d529648fcacf0876728e",
+        "accounts": 8
+      },
+      "github": {
+        "mode": "offline",
+        "source": "data/fixtures/github_org.fake.json",
+        "source_sha256": "ba252397e7e53b448ac8d75effd160cdb80338275c6dc41a62715989264e09d0",
+        "accounts": 8
+      },
+      "msgraph": {
+        "mode": "offline",
+        "source": "data/fixtures/msgraph_users.fake.json",
+        "source_sha256": "d4aec69cc58922890aafae3c9add4778cde75caf3dab58e47321374cd3259453",
+        "accounts": 7
+      },
+      "okta": {
+        "mode": "offline",
+        "source": "data/fixtures/okta_users.fake.json",
+        "source_sha256": "451364348d0c605a72eb21afafc20a9e883a46c4f170b5e7c6120e8a34106470",
+        "accounts": 9
+      }
+    }
+  },
+  "summary": {
+    "exceptions": 12,
+    "by_type": {
+      "EXCESS_ADMIN": 3,
+      "ORPHANED": 4,
+      "TERMINATED_ACTIVE": 5
+    },
+    "by_severity": {
+      "High": 5,
+      "Low": 2,
+      "Medium": 5
+    }
+  }
+}

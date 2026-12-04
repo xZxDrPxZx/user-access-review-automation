@@ -1,0 +1,17 @@
+{
+  "_note": "FAKE SAMPLE DATA in the shape of `aws iam get-account-authorization-details`. All users are fictional.",
+  "UserDetailList": [
+    {"UserName": "jordan.lee", "Tags": [{"Key": "email", "Value": "jordan.lee@example.com"}], "GroupList": ["Admins"], "AttachedManagedPolicies": []},
+    {"UserName": "priya.shah", "Tags": [{"Key": "email", "Value": "priya.shah@example.com"}], "GroupList": ["Developers"], "AttachedManagedPolicies": []},
+    {"UserName": "marcus.webb", "Tags": [{"Key": "email", "Value": "marcus.webb@example.com"}], "GroupList": ["Developers"], "AttachedManagedPolicies": [{"PolicyName": "PowerUserAccess", "PolicyArn": "arn:aws:iam::aws:policy/PowerUserAccess"}]},
+    {"UserName": "elena.ortiz", "Tags": [{"Key": "email", "Value": "elena.ortiz@example.com"}], "GroupList": [], "AttachedManagedPolicies": [{"PolicyName": "AdministratorAccess", "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}]},
+    {"UserName": "mia.park", "Tags": [{"Key": "email", "Value": "mia.park@example.com"}], "GroupList": ["Admins"], "AttachedManagedPolicies": []},
+    {"UserName": "omar.haddad", "Tags": [{"Key": "email", "Value": "omar.haddad@example.com"}], "GroupList": [], "AttachedManagedPolicies": [{"PolicyName": "SecurityAudit", "PolicyArn": "arn:aws:iam::aws:policy/SecurityAudit"}]},
+    {"UserName": "svc-backup", "GroupList": [], "AttachedManagedPolicies": [], "UserPolicyList": [{"PolicyName": "backup-bucket-write", "PolicyDocument": {"Version": "2012-10-17", "Statement": [{"Effect": "Allow", "Action": ["s3:PutObject"], "Resource": "arn:aws:s3:::example-backups/*"}]}}]},
+    {"UserName": "temp.audit", "GroupList": [], "AttachedManagedPolicies": [], "UserPolicyList": [{"PolicyName": "temp-full-access", "PolicyDocument": {"Version": "2012-10-17", "Statement": [{"Effect": "Allow", "Action": "*", "Resource": "*"}]}}]}
+  ],
+  "GroupDetailList": [
+    {"GroupName": "Admins", "AttachedManagedPolicies": [{"PolicyName": "AdministratorAccess", "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}]},
+    {"GroupName": "Developers", "AttachedManagedPolicies": [{"PolicyName": "ReadOnlyAccess", "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"}]}
+  ]
+}

@@ -1,0 +1,15 @@
+# FAKE SAMPLE DATA. Every person below is fictional. Company "Example Co" does not exist. Emails use the reserved example.com domain.
+employee_id,full_name,username,email,department,job_title,role,status,termination_date,alt_ids
+FAKE-0001,Jordan Lee,jordan.lee,jordan.lee@example.com,IT,Systems Administrator,it-admin,active,,
+FAKE-0002,Priya Shah,priya.shah,priya.shah@example.com,Engineering,Software Engineer,engineer,active,,pshah-dev
+FAKE-0003,Marcus Webb,marcus.webb,marcus.webb@example.com,Engineering,Software Engineer,engineer,terminated,2026-10-15,
+FAKE-0004,Elena Ortiz,elena.ortiz,elena.ortiz@example.com,Finance,Accounts Analyst,finance,active,,
+FAKE-0005,Sam Nguyen,sam.nguyen,sam.nguyen@example.com,Engineering,Software Engineer,engineer,active,,
+FAKE-0006,Dana Cole,dana.cole,dana.cole@example.com,Human Resources,HR Analyst,hr-analyst,active,,
+FAKE-0007,Tyler Brooks,tyler.brooks,tyler.brooks@example.com,Engineering,Software Engineer,engineer,terminated,2026-11-20,
+FAKE-0008,Mia Park,mia.park,mia.park@example.com,IT,Security Engineer,it-admin,active,,
+FAKE-0009,Omar Haddad,omar.haddad,omar.haddad@example.com,Security,Security Analyst,security-analyst,active,,
+FAKE-0010,Chloe Baker,chloe.baker,chloe.baker@example.com,Engineering,Contract Developer,contractor,terminated,2026-11-30,
+FAKE-0011,Ravi Iyer,ravi.iyer,ravi.iyer@example.com,Engineering,Software Engineer,engineer,active,,
+FAKE-0012,Nora Kim,nora.kim,nora.kim@example.com,Finance,Finance Manager,finance,active,,
+FAKE-0013,Sam Rivera,sam.rivera,sam.rivera@example.com,Engineering,Software Engineer,engineer,terminated,2026-12-04,
